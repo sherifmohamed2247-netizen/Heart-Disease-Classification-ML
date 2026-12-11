@@ -1,0 +1,2 @@
+Best Model,Best CV F1,CV Train F1,CV F1 Gap,Test Accuracy,Precision,Recall,F1 Score,ROC-AUC,Fit Diagnosis
+SVM,0.8441213856158949,0.8986446859993199,0.05452330038342501,0.842391304347826,0.8173913043478261,0.9215686274509803,0.8663594470046083,0.9166666666666667,No strong overfitting/underfitting signal from these simple score-gap checks.
